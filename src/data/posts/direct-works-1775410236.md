@@ -1,6 +1,6 @@
 ---
 title: "Direct API Works"
-date: 2026-11-30T02:32:52.438Z
+date: 2026-11-30T12:21:25.111Z
 description: ""
 slug: "direct-works-1775410236"
 ---
