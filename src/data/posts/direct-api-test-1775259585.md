@@ -1,6 +1,6 @@
 ---
 title: "Direct API Test 1775259585"
-date: 2026-12-17T20:42:01.406Z
+date: 2026-12-17T23:55:07.174Z
 description: "Test via direkter Webflow API"
 slug: "direct-api-test-1775259585"
 ---
