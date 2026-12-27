@@ -1,6 +1,6 @@
 ---
 title: "Direct API Verification Test"
-date: 2026-12-26T22:47:55.723Z
+date: 2026-12-27T02:19:14.482Z
 description: ""
 slug: "direct-api-verification-1775489774"
 ---
