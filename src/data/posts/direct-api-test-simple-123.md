@@ -1,6 +1,6 @@
 ---
 title: "Direct API Test Simple"
-date: 2026-12-29T22:51:16.764Z
+date: 2026-12-30T03:17:06.744Z
 description: ""
 slug: "direct-api-test-simple-123"
 ---
